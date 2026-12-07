@@ -29,7 +29,7 @@ jobs:
         with:
           ref: ${{ inputs.release_ref }}
           persist-credentials: false
-      - uses: actions/setup-node@1d0ff469b7ec7b3cb9d8673fde0c81c44821de2a
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24'
       - name: Build and qualify the exact native image
